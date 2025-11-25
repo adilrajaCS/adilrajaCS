@@ -1,4 +1,4 @@
-# adilrajaCS
+# Adil Raja
 
 **NLP Researcher | Data Scientist**  
 Building intelligent systems for governance and policy. Working with ML, LLMs, and data-centric methods to solve real-world problems.
