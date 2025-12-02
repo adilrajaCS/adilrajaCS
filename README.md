@@ -13,28 +13,23 @@ Building intelligent systems for governance and policy. Working with ML, LLMs, a
 ## Research
 **AI-Driven Language Intelligence and Data-Centric Computation for Next-Generation Policy & Governance Systems**
 
-### Selected projects
+### Selected Papers
 1. **Machine Learning and Data-Centric Modeling for Enhancing Governance Systems in Dengue Prevention**  
-   ML models and data pipelines for predictive surveillance and intervention prioritization.
+   
 
-2. **Natural Language Intelligence and ML Approaches for Effective Policy Planning — World Food Programme Global School Feeding Scheme**  
-   NLP pipelines and analytics for policy planning, stakeholder analysis, and evidence extraction.
+2. **Natural Language Intelligence and Machine Learning Approaches for Effective Policy Planning — World Food Programme Global School Feeding Scheme**  
+ 
 
 ---
 
 ## Tech stack
-- **Languages & Core:** Python, Java, SQL  
-- **ML / NLP / Data:** NLP, ML, DL, Data Science, DSA  
+- **Programming Languages:** Python, Java, SQL  
+- **Research:** NLP, ML, DL, Data Science, 
+- **Core Subjects:**  Data structure and Algorithms ( Trained Student for Placement on various Coding Platform like, *Leetcode, GeekforGeeks, HackerRank), Operating Systems, Computer Networks , Database management System.
 - **Web & APIs:** FastAPI, Flask  
 - **Tools & Platforms:** Git & GitHub, PyCharm, Kaggle, Jupyter, Colab
 
 ---
-
-## Core Courses
-- Operating Systems  
-- Computer Networks  
-- DBMS
-
 ---
 
 ## How to use this repo
