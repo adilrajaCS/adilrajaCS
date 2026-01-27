@@ -1,7 +1,7 @@
 # Adil Raja
 
-**NLP Researcher | Data Scientist**  
-Building intelligent systems for governance and policy. Working with ML, LLMs, and data-centric methods to solve real-world problems.
+**ML and DL Researcher | Data Scientist |NLP(Text Data)**  
+Building intelligent systems for governance and policy. Working with ML, DL, NLP, and data-centric methods to solve real-world problems.
 
 ---
 
@@ -11,22 +11,22 @@ Building intelligent systems for governance and policy. Working with ML, LLMs, a
 ---
 
 ## Research
-**AI-Driven Language Intelligence and Data-Centric Computation for Next-Generation Policy & Governance Systems**
+**Machine Learning–Driven Multimodal Data Intelligence for Evidence-Based Policy and Governance Systems**
 
 ### Selected Papers
 1. **Machine Learning and Data-Centric Modeling for Enhancing Governance Systems in Dengue Prevention**  
    
 
-2. **Natural Language Intelligence and Machine Learning Approaches for Effective Policy Planning — World Food Programme Global School Feeding Scheme**  
+2. **Machine Learning–Based Text Intelligence for Policy Planning and Governance in the World Food Programme’s Global School Feeding Scheme**  
  
 
 ---
 
 ## Tech stack
 - **Programming Languages:** Python, Java, SQL  
-- **Research:** NLP, ML, DL, Data Science, 
+- **Research:**  ML, DL, NLP(Text data), Data Science, 
 - **Core Subjects:**  Data structure and Algorithms ( Trained Student for Placement on various Coding Platform like, *Leetcode, GeekforGeeks, HackerRank), Operating Systems, Computer Networks , Database management System.
-- **Web & APIs:** FastAPI, Flask  
+- **Web & APIs:** FastAPI, Flask, Django 
 - **Tools & Platforms:** Git & GitHub, PyCharm, Kaggle, Jupyter, Colab
 
 ---
